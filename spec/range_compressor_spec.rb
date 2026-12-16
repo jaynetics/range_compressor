@@ -1,8 +1,5 @@
 require 'set'
-begin
-  require 'sorted_set'
-rescue LoadError
-end
+require 'sorted_set' if RUBY_VERSION.to_f >= 3.0
 
 RSpec.describe RangeCompressor do
   it 'has a version number' do
