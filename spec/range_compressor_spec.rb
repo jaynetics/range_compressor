@@ -1,4 +1,8 @@
 require 'set'
+begin
+  require 'sorted_set'
+rescue LoadError
+end
 
 RSpec.describe RangeCompressor do
   it 'has a version number' do
